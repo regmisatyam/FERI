@@ -1,0 +1,19 @@
+# --- Core (required to run the pipeline, the verify scripts, and the test suite) ---
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.3
+pytest>=7.4
+
+# --- Optional: real cry-audio features (falls back to a NumPy FFT implementation) ---
+librosa>=0.10
+soundfile>=0.12
+
+# --- Optional: real facial landmarks (falls back to supplied/synthetic landmarks) ---
+mediapipe>=0.10
+opencv-python-headless>=4.8
+
+# --- Optional: LLM caregiver explanations (falls back to a deterministic template) ---
+# Requires ANTHROPIC_API_KEY in the environment; model set via FERI_LLM_MODEL.
+anthropic>=0.39
+langchain-anthropic>=0.2
+langchain-core>=0.3
